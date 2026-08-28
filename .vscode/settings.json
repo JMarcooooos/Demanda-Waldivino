@@ -1,0 +1,5 @@
+{
+  "positron.r.useNativePipe": true,
+  "markdown.extension.completion.enabled": false,
+  "markdown.extension.tableFormatter.enabled": false
+}
